@@ -1,0 +1,10 @@
+nicegui>=2.0
+sqlmodel>=0.0.22
+openpyxl
+pypdf
+requests
+beautifulsoup4
+google-genai
+playwright
+python-dotenv
+pytest

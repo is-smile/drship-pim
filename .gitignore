@@ -1,0 +1,44 @@
+# Bí mật (API Key, mật khẩu CMS): chỉ ở .env, không bao giờ vào git
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Dữ liệu chạy của ứng dụng (database, catalog, ảnh, log, ảnh chụp lỗi CMS)
+rpa_store.db
+rpa_store.db-*
+storage/
+logs/
+.nicegui/
+
+# File dữ liệu người dùng (Excel, PDF, ảnh) không đưa vào git
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+
+# IDE, hệ điều hành, công cụ
+.vscode/
+.idea/
+.agents/
+.playwright-mcp/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
